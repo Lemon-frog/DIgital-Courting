@@ -1,10 +1,18 @@
 # To Jai, The Love of My Life
 
-> A handcrafted interactive love letter for Jai: six illustrated scenes, poetic promises, animated storytelling, and a moonlit serenade.
+> A handcrafted, interactive digital love letter told through illustrated scenes, gentle animation, poetry, and music.
 
 **Live experience:** [to-jai-the-love-of-my-life.vercel.app](https://to-jai-the-love-of-my-life.vercel.app/)
 
-This project is a personalized, browser-based story that turns a digital page into an intimate narrative. It combines original illustrations, character dialogue, gentle motion, handwritten-style poetry, and music to create an experience that unfolds scene by scene.
+[![HTML5](https://img.shields.io/badge/HTML5-62.5%25-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
+[![JavaScript](https://img.shields.io/badge/JavaScript-27.2%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![CSS3](https://img.shields.io/badge/CSS3-10.3%25-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
+[![GSAP](https://img.shields.io/badge/GSAP-Animation-88CE02?style=for-the-badge&logo=greensock&logoColor=white)](https://gsap.com/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-Play_CDN-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Vercel](https://img.shields.io/badge/Vercel-Deployed-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
+[![License](https://img.shields.io/badge/License-Unspecified-lightgrey?style=for-the-badge)](#license)
+
+This project is a personalized, browser-based story that turns a digital page into an intimate narrative. It combines original illustrations, character dialogue, gentle motion, handwritten-style poetry, and a moonlit soundtrack into an interactive experience.
 
 ## Highlights
 
@@ -13,7 +21,7 @@ This project is a personalized, browser-based story that turns a digital page in
 - Original SVG illustrations and handcrafted visual details
 - Moonlit serenade scene with synchronized lyrics and ambient animation
 - Three original poem cards: **Lantern**, **Serenade**, and **Vow**
-- Interactive finale and invitation to a last dance
+- Interactive finale and invitation to a final dance
 - Looping background music activated after the visitor proceeds
 - Responsive layouts for desktop, tablet, and mobile devices
 - Reduced-motion support for visitors who prefer less animation
