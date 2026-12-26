@@ -13,11 +13,11 @@
   /* ----- What he says. Edit freely. "mood" drives his gestures:
          wave = big wave, shy = slower wave + head tilt, offer = holds the flower out to you ----- */
   const LINES = [
-    { text: "Hi Jai! Sana ayos ka lang diyan.", mood: 'wave' },
+    { text: "Hi! Sana ayos ka lang diyan.", mood: 'wave' },
     { text: "Alam kong magkalayo tayo ngayon.", mood: 'wave' },
     { text: "Pero gusto ko pa rin na ligawan ka.", mood: 'shy' },
     { text: "Hindi hadlang ang distansya para sa pagmamahal ko sayo.", mood: 'offer' },
-    { text: "Kaya Jai, may tanong ako sayo.", mood: 'offer' }
+    { text: "Kaya may tanong ako sayo.", mood: 'offer' }
   ];
 
   /* ----- Backdrop: warm bokeh + grass ----- */
