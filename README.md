@@ -1,8 +1,8 @@
-# To Jai, The Love of My Life
+# Digital Courting
 
 > A handcrafted, interactive digital love letter told through illustrated scenes, gentle animation, poetry, and music.
 
-**Live experience:** [to-jai-the-love-of-my-life.vercel.app](https://to-jai-the-love-of-my-life.vercel.app/)
+**Live experience:** [to-jai-the-love-of-my-life.vercel.app]((https://digital-courting.vercel.app/))
 
 [![HTML5](https://img.shields.io/badge/HTML5-62.5%25-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
 [![JavaScript](https://img.shields.io/badge/JavaScript-27.2%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
